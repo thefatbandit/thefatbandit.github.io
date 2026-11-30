@@ -35,8 +35,8 @@ The company fears a lack of supply & rising prices so fixes on a somewhat fixed 
 - $F_{0_T}$: The fixed price set in the contract at the end of the maturity period $T$.
 - $Spot_T$: The market price at the end of maturity period $T$.
 
-{{< alert type="warning" >}}
-💡 Gain of one party = Loss of the other party
+{{< alert type="info" >}}
+Gain of one party = Loss of the other party
 It’s a ***zero-sum gain*** where in aggregate, the parties are at no loss.
 {{< /alert >}}
 
@@ -86,8 +86,8 @@ Some features of futures contract:
 4. The ***commodity buyer*** approaches the exchange taking a ***long futures position*** at a certain price to be delivered within.
 5. Once an agreement on the trade is made between buyer & supplier. Then ***novation*** of contracts occurs.
     
-{{< alert type="warning" >}}
-💡Novation is **the replacement of one of the parties in an agreement between two parties**, with the agreement of all three parties involved. To novate is to replace an old obligation with a new one.
+{{< alert type="info" >}}
+Novation is **the replacement of one of the parties in an agreement between two parties**, with the agreement of all three parties involved. To novate is to replace an old obligation with a new one.
 {{< /alert >}}
     
 6. So the exchange now takes care of counter-party risk
@@ -117,8 +117,8 @@ The exchange contracts have a ***margin*** (an amount the buyer/seller has to pa
 - **Open Interest (*applicable on derivative contracts only*):**  OI is the total number of outstanding derivative contracts that have not been settled. Consider only 1 of long/short futures positions.
 - **Change in Open Interest**
     
-{{< alert type="warning" >}}
-💡 Open Interest is always +ve. but Change in OI can be -ve
+{{< alert type="info" >}}
+Open Interest is always +ve. but Change in OI can be -ve
 {{< /alert >}}  
 
 ### Open Interest Calculations

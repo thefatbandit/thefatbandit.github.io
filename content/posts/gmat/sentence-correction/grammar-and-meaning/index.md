@@ -28,8 +28,8 @@ Set of words containing a subject and a working verb
 {{< /alert >}}
 </details>  
     
-{{< alert type="warning" >}}
-💡 Using the question “Who did what?” will point to the subject and working verb
+{{< alert type="info" >}}
+Using the question “Who did what?” will point to the subject and working verb
 {{< /alert >}}
 
 **Independent Clause:** Standalone correct sentence.
@@ -67,8 +67,8 @@ In this sentence, “which lives next door” is a non-essential clause. If we k
 {{< /alert >}}
 </details>  
 
-{{< alert type="warning" >}}
-💡 The "comma which" structure is an example of a non-essential modifier.
+{{< alert type="info" >}}
+The "comma which" structure is an example of a non-essential modifier.
 {{< /alert >}}
 
 ### Sentence Core
@@ -89,8 +89,8 @@ A flag to show that a certain kind of issue is being tested.
 
 <u>**E.g:**</u> Unlike is a comparison marker. 
 
-{{< alert type="warning" >}}
-💡 Keep a record of all markers & the grammar issue they point at.
+{{< alert type="info" >}}
+Keep a record of all markers & the grammar issue they point at.
 {{< /alert >}}
 
 ## Meaning: A Closer Look
@@ -190,7 +190,7 @@ These express the various levels of certainty, obligation & reality. The meaning
 A court never ***suggests*** its final decision. It always gives a ruling which is strictly followed by everyone. But the “should” in the second sentence makes the decision a suggestion.
 
 {{< alert type="danger" >}}
-🚨 On the GMAT, <u>***“SHOULD” → Moral Obligation***</u>
+On the GMAT, <u>***“SHOULD” → Moral Obligation***</u>
 {{< /alert >}}
 
 ### Place Your Words
@@ -205,8 +205,8 @@ Placement of some words can change the entire meaning of a sentence.
 
 Here, the intent shifts from “*how many”* children (all of them) to “*how much”* the children were covered in mud (all over).
 
-{{< alert type="warning" >}}
-💡 Word Place Change ⇒ Check for possible meaning change
+{{< alert type="info" >}}
+Word Place Change ⇒ Check for possible meaning change
 The correct word placement should resolve all sentence ambiguity.
 {{< /alert >}}
 
@@ -226,8 +226,8 @@ Sentences contain pairs of words or phrases that must match.
 
 Here the state *Alaska* is being compared with the *temperature* in Florida. It’s illogical to compare a state to the temperature in another state. 
 
-{{< alert type="warning" >}}
-💡 Connected words must always make sense together.
+{{< alert type="info" >}}
+Connected words must always make sense together.
 {{< /alert >}}
 
 ## Avoiding Redundancy
@@ -254,8 +254,8 @@ Most common redundancy trap.
 
 These are the most sneaky. It is easy to sneak in 2 redundant time expressions. 
 
-{{< alert type="warning" >}}
-💡 <u>*One of the expressions being in the non-underlined part*</u> are specially sneaky.
+{{< alert type="info" >}}
+<u>*One of the expressions being in the non-underlined part*</u> are specially sneaky.
 {{< /alert >}}
 
 But there can be representations, provided the meaning supports it.

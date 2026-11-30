@@ -28,8 +28,8 @@ Although William Pereira first gained national recognition for his movie set des
 
 (E) including those for Reap the Wild Wind and Jane Eyre, future generations will remember
 
-{{< alert type="warning" >}}
-💡 **Option (A)** is the ***original sentence*** always.
+{{< alert type="info" >}}
+**Option (A)** is the ***original sentence*** always.
 20% of the time the answer is (A). So we shouldn’t neglect it completely.
 {{< /alert >}}
 
@@ -40,7 +40,7 @@ Guess on the remaining options beyond the 2 min mark.
 ## Solution Process
 
 {{< alert type="danger" >}}
-🚨 Destroy all sense of “The answer sounds good.” Use grammar rules to find answers.
+Destroy all sense of “The answer sounds good.” Use grammar rules to find answers.
 {{< /alert >}}
 
 {{< img src="images/sc_process.jpg" align="center" >}}
@@ -78,8 +78,8 @@ Guess on the remaining options beyond the 2 min mark.
 </table>
 {{< vs 1 >}}
 
-{{< alert type="warning" >}}
-💡 There will ***always be a split between the first word*** of the 5 options.
+{{< alert type="info" >}}
+There will ***always be a split between the first word*** of the 5 options.
 {{< /alert >}}
 
 ## Step 2: Read for meaning
@@ -98,7 +98,7 @@ This sentence is grammatically correct. But doesn’t convey the meaning clearly
 - Might not be possible at all times but should be tried since it saves a lot of time.
 
 {{< alert type="danger" >}}
-🚨 <u>DO NOT</u> READ THE 1ST ANSWER CHOICE
+<u>DO NOT</u> READ THE 1ST ANSWER CHOICE
 {{< /alert >}}
 
 ### Step 3: Finding A Starting Point
@@ -123,7 +123,7 @@ During practice, if we’re down to 2 answer choices, we should simply pick of t
 - How would someone mistakenly justify picking any of the wrong answers?
 
 {{< alert type="danger" >}}
-🚨 ***DO NOT*** go for shorter answer always. Focus on grammar & meaning 
+***DO NOT*** go for shorter answer always. Focus on grammar & meaning 
 
 (Most of the times concision errors have a ***meaning/idiom error***)
 {{< /alert >}}
@@ -131,7 +131,7 @@ During practice, if we’re down to 2 answer choices, we should simply pick of t
 ### Step 5: Repeat
 
 {{< alert type="danger" >}}
-🚨 The correct answer doesn’t necessarily have to sound perfect to us too
+The correct answer doesn’t necessarily have to sound perfect to us too
 {{< /alert >}}
 
 ### Step 6: Read the Answer Choice back into the sentence

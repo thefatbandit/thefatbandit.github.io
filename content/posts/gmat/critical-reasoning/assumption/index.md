@@ -16,8 +16,8 @@ math: true
 ---
 An ***assumption is simply an unstated premise*** that must be true in order for the argument to be true. It is an integral component of the argument that the author takes for granted and leaves unsaid.
 
-{{< alert type="warning" >}}
-💡 The answer to an assumption question must be something that the author must believe in order for the conclusion to be properly drawn.
+{{< alert type="info" >}}
+The answer to an assumption question must be something that the author must believe in order for the conclusion to be properly drawn.
 
 The assumptions are ***minimal & can’t contain extraneous statements***
 {{< /alert >}}
@@ -65,8 +65,8 @@ The linking ***assumption*** here is that ***Socrates was a male citizen of Athe
 </details>
 {{< vs 1 >}}   
     
-{{< alert type="warning" >}}
-💡 Should you ever see a gap/new element in the conclusion, a Supporter assumption answer will close the gap/connect the new element.
+{{< alert type="info" >}}
+Should you ever see a gap/new element in the conclusion, a Supporter assumption answer will close the gap/connect the new element.
 {{< /alert >}}
     
 1. **Defender Assumptions:** They protect the argument by eliminating ideas that could weaken the argument. 
@@ -91,13 +91,13 @@ These statements “defend” the argument by showing that a possible avenue of 
 </details>
 {{< vs 1 >}}
     
-{{< alert type="warning" >}}
-💡 If there are no discernable weakness in the argument, expect to see a defender answer choice.
+{{< alert type="info" >}}
+If there are no discernable weakness in the argument, expect to see a defender answer choice.
 {{< /alert >}}
 
 
 {{< alert type="danger" >}}
-🚨 **NOTE:** You can pre-phase on the supporter answer choices. But for the defender answers, there are too many possibilities to consider.
+**NOTE:** You can pre-phase on the supporter answer choices. But for the defender answers, there are too many possibilities to consider.
 {{< /alert >}}
 
 ## The Assumption Negation Technique
@@ -119,7 +119,7 @@ Through this, we can decide between Contenders or confirm our answer choice. It 
 2. The negated answer choice that attacks the argument is the correct answer 
 
 {{< alert type="danger" >}}
-🚨 The Assumption Negation Technique is a tedious process & should only be applied on contenders & NOT every answer choice.
+The Assumption Negation Technique is a tedious process & should only be applied on contenders & NOT every answer choice.
 {{< /alert >}}
 
 ### Logical Opposites
@@ -184,7 +184,7 @@ We might be tempted to give “sour” as an answer but that doesn’t cover eve
    The chances of such answers being ***correct*** is unusually high.
 
 {{< alert type="danger" >}}
-🚨 But don’t just blindly assume it to be the answer. Use the proper negation to check the answer.
+But don’t just blindly assume it to be the answer. Use the proper negation to check the answer.
 {{< /alert >}}
     
 2. **Avoid  “*the primary purpose*”, “*top priority*”, or “*the main factor*” answers claiming most important consideration for the author**

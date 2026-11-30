@@ -28,7 +28,7 @@ The correct answer choice maybe:
 The correct answer choice can always be proven by referring to the facts stated in the stimulus. Any answer choice we select **should not** be selected on the basis that it “sounds good”.
 
 {{< alert type="danger" >}}
-🚨 Do not bring in information from outside the stimulus (however true it may be in your experience) aside from commonsense assumptions.
+Do not bring in information from outside the stimulus (however true it may be in your experience) aside from commonsense assumptions.
 {{< /alert >}}
 
 ## Question Stem types
@@ -43,8 +43,8 @@ The correct answer choice can always be proven by referring to the facts stated 
     - “...most strongly support which of the following?”
     - “Which of the following can be properly inferred...”
 
-{{< alert type="warning" >}}
-💡 ***“infer”*** means ***“must be true”*** only in the GMAT context
+{{< alert type="info" >}}
+***“infer”*** means ***“must be true”*** only in the GMAT context
 {{< /alert >}}
     
 ##### ***E.g.***

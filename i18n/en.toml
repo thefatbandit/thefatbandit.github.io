@@ -4,3 +4,10 @@ other = "Key Achievements:"
 
 [toc_heading]
 other = "On this page"
+
+# Toha's post page prints {{ .ReadingTime }}{{ i18n "minute" }} with no space between
+# ("3minutes"). The leading space fixes it; on post cards, which already
+# have a space, HTML collapses the two into one.
+[minute]
+one = " minute"
+other = " minutes"

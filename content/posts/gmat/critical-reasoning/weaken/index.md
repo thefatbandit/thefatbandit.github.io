@@ -16,8 +16,8 @@ math: true
 ---
 Weaken type question require you to select the answer choice that undermines the author’s argument as decisively as possible.
 
-{{< alert type="warning" >}}
-💡 **MOST FREQUENT CR QUESTION TYPE**
+{{< alert type="info" >}}
+**MOST FREQUENT CR QUESTION TYPE**
 {{< /alert >}}
 
 ## Rules to Solve
@@ -49,7 +49,7 @@ Weaken type question require you to select the answer choice that undermines the
 The key is to weaken not attack the conclusion
 
 {{< alert type="danger" >}}
-🚨 Attack is not the same as destroy (***Attack ≠ Destroy***). *The answer choices most likely hurt the argument.* 
+Attack is not the same as destroy (***Attack ≠ Destroy***). *The answer choices most likely hurt the argument.* 
 
 When evaluating an answer ask ***“Would this answer choice make the author reconsider his/her position or force the author to respond?”***
 
@@ -59,8 +59,8 @@ When evaluating an answer ask ***“Would this answer choice make the author rec
 
 Attacking the premises on which the conclusion rests. Rare occurrence since it makes easy spotting of answer choice.
 
-{{< alert type="warning" >}}
-💡 One of the ***few rare times a premise is attacked***, it is a ***sub-conclusion*** that is being used to drive in the main conclusion
+{{< alert type="info" >}}
+One of the ***few rare times a premise is attacked***, it is a ***sub-conclusion*** that is being used to drive in the main conclusion
 {{< /alert >}}
 
 ## 🚨The Conclusion🚨

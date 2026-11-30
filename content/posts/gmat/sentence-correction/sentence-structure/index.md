@@ -25,7 +25,7 @@ A sentence missing the subject/verb is just a fragment. In GMAT, *the correct an
 **E.g:**  **The cat sitting by the stairs.** ❌
 
 {{< alert type="danger" >}}
-🚨 Verbs ≠ Complete Sentence
+Verbs ≠ Complete Sentence
 {{< /alert >}}
 
 Here although sitting looks like a verb, its a ***working verb*** that can run a sentence by itself.
@@ -33,8 +33,8 @@ Here although sitting looks like a verb, its a ***working verb*** that can run a
 1. **The cat sitting by the stairs WATCHED the mouse** ✅ | *<u>watched</u>* is a working verb here.
 2. **The cat WAS SITTING by the stairs.** ✅ **|** *<u>sitting</u>* is called a ***present participle***
 
-{{< alert type="warning" >}}
-💡 "*-ing*" word by itself is never a working verb.
+{{< alert type="info" >}}
+"*-ing*" word by itself is never a working verb.
 {{< /alert >}}
 
 ### Subject-Verb Number Disagreement
@@ -69,7 +69,7 @@ So the correct sentence would be: “*Lin, as well as Guy, drives to work everyd
 {{< vs 1 >}}   
 
 {{< alert type="danger" >}}
-🚨 X ***and*** Y ⇒ Plural (Subject= X and Y)
+X ***and*** Y ⇒ Plural (Subject= X and Y)
 X ***as well as*** Y ⇒ Singular (Subject = X)
 {{< /alert >}}
 
@@ -117,7 +117,7 @@ Group of words headed by a preposition
 Prepositions modify/describe a noun.
 
 {{< alert type="danger" >}}
-🚨 A noun in a prepositional phrase can **NEVER** be the subject of the sentence.
+A noun in a prepositional phrase can **NEVER** be the subject of the sentence.
 {{< /alert >}}
 
 <details><summary><b><i><u>Eg:</u></i></b> Near Galway, the houses on the road to Spiddle <b><i>is/are</i></b> gorgeous</summary>
@@ -133,8 +133,8 @@ Prepositions modify/describe a noun.
 
 *Clauses that begin with **who/because*** and cannot stand alone as sentences. 
 
-{{< alert type="warning" >}}
-💡 Stripping away the dependent clause still leaves out a complete sentence.
+{{< alert type="info" >}}
+Stripping away the dependent clause still leaves out a complete sentence.
 {{< /alert >}}
 
 <details><summary><b><i><u>Eg:</u></i></b> Because she studied hard, she earned a good score on the test</summary>
@@ -179,8 +179,8 @@ Focus on getting the error. The error can be fixed under multiple rewrites.
 
 The word “that” in a sentence signals that more information is coming. 
 
-{{< alert type="warning" >}}
-💡 ***The word “THAT” acts as a reset in a sentence.*** A new subject-verb-object structure will follow.
+{{< alert type="info" >}}
+***The word “THAT” acts as a reset in a sentence.*** A new subject-verb-object structure will follow.
 {{< /alert >}}
 
 The <mark style="background: #e06666!important">teacher</mark> <mark>is</mark> confident that | her <mark style="background: #e06666!important">students</mark> <mark>mastered</mark> the <mark style="background: #00ced1!important">lesson</mark>.
@@ -210,8 +210,8 @@ Do we know Meryl Streep herself? Or something about her?
 Lin drove to work, but Guy rode his bike 
 **Yellow:** Independent Clause | **Green:** conjunction
 
-{{< alert type="warning" >}}
-💡 Ind. Clause ↔ Comma-Conjunction ↔ Ind. Clause
+{{< alert type="info" >}}
+Ind. Clause ↔ Comma-Conjunction ↔ Ind. Clause
 {{< /alert >}}
 
 But just a comma to join the sentences is not enough. This is called a run-on sentence.
@@ -219,7 +219,7 @@ But just a comma to join the sentences is not enough. This is called a run-on se
 &emsp;❌ Lin drove to work, Guy rode his bike 
 
 {{< alert type="danger" >}}
-🚨 Despite a conjunction being used, we need to ensure that the 2 parts being joined are in fact independent clauses.
+Despite a conjunction being used, we need to ensure that the 2 parts being joined are in fact independent clauses.
 {{< /alert >}}
 
 **<u>Eg:</u>** 
@@ -228,8 +228,8 @@ But just a comma to join the sentences is not enough. This is called a run-on se
 
 &emsp;Andrew & Lisa are inseparable; they do everything together ✅
 
-{{< alert type="warning" >}}
-💡 Commonly used 7 conjunctions for this purpose:
+{{< alert type="info" >}}
+Commonly used 7 conjunctions for this purpose:
 **<u>F</u>**or | **<u>A</u>**nd | **<u>N</u>**or | **<u>B</u>**ut | **<u>O</u>**r | **<u>Y</u>**et | **<u>S</u>**o (FANBOYS)
 {{< /alert >}}
 
@@ -246,8 +246,8 @@ In summary take care:
 
 **<mark style="background: #e06666!important">NOTE:</mark>** Conjunctions ⇒ comma (,) | Transitional Elements ⇒ semicolon (;)
 
-{{< alert type="warning" >}}
-💡 Commonly used together with “however”, “”therefore”, or “in addition” to establish relationship beyond the (***;***)
+{{< alert type="info" >}}
+Commonly used together with “however”, “”therefore”, or “in addition” to establish relationship beyond the (***;***)
 {{< /alert >}}
 
 ##### Lists
@@ -272,8 +272,8 @@ Provides further explanation for what comes before it.
 - Whatever needs the explanation should be kept close to the colon.
 - We can put a main clause after a colon as well. But it should explain the preceding clause.
 
-{{< alert type="warning" >}}
-💡 **Semicolon:** Connects 2 related independent clauses
+{{< alert type="info" >}}
+**Semicolon:** Connects 2 related independent clauses
 **Colon:** Connects a sentence with examples/explanation
 {{< /alert >}}
 

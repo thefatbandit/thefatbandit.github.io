@@ -16,8 +16,8 @@ math: true
 ---
 A modifier describes/provides extra information about something else in the sentence. Incorrectly used modifiers lead to ambiguity or illogical meaning.
 
-{{< alert type="warning" >}}
-💡 Many modifiers answer the questions ***who***, ***what***, ***when***, ***where***, or ***why***
+{{< alert type="info" >}}
+Many modifiers answer the questions ***who***, ***what***, ***when***, ***where***, or ***why***
 {{< /alert >}}
 
 ## Adjectives & Adverbs
@@ -34,8 +34,8 @@ These are *one-word modifiers*.
 
 Many adverbs are formed by adding “*-ly”* to the adjective
 
-{{< alert type="warning" >}}
-💡 Often Adjective ↔ Adverb use will be interchanged as the sentence error.
+{{< alert type="info" >}}
+Often Adjective ↔ Adverb use will be interchanged as the sentence error.
 {{< /alert >}}
 
 These errors are often grammatically correct but can be found out on logical basis.
@@ -110,8 +110,8 @@ Apart from adjectives, there are some phrases that act as noun modifiers too.
 </table>
 {{< vs 1 >}}
 
-{{< alert type="warning" >}}
-💡 Noun modifiers answer: ***WHO***, ***WHAT***, ***WHICH***, OR ***WHERE***
+{{< alert type="info" >}}
+Noun modifiers answer: ***WHO***, ***WHAT***, ***WHICH***, OR ***WHERE***
 {{< /alert >}}
 
 ### Essential Vs. Non-Essential Modifiers
@@ -124,8 +124,8 @@ Apart from adjectives, there are some phrases that act as noun modifiers too.
 
 The reader must know exactly which noun is the modifier modifying. 
 
-{{< alert type="warning" >}}
-🚨 ***Noun Modifiers & Nouns should be very close to each other.***
+{{< alert type="danger" >}}
+***Noun Modifiers & Nouns should be very close to each other.***
 {{< /alert >}}
 
 **<u>Eg:</u>** 
@@ -134,8 +134,8 @@ The reader must know exactly which noun is the modifier modifying.
 
 &emsp;✅ A hard worker and loyal team player, Sue managed the new project.
 
-{{< alert type="warning" >}}
-💡 In case of multiple modifiers, the ***essential modifier is kept closer to the noun***.
+{{< alert type="info" >}}
+In case of multiple modifiers, the ***essential modifier is kept closer to the noun***.
 
 &emsp;☑️ Jim biked along an **old dirt road** to get to his house, *which cut through the woods*.
 <br>&emsp;✅✅ To get to his house, Jim biked along an **old dirt road**, *which cut through the woods*.
@@ -143,8 +143,8 @@ The reader must know exactly which noun is the modifier modifying.
 
 ### Possessive Nouns ≠ Nouns
 
-{{< alert type="warning" >}}
-💡 Possessive Nouns can never be the subject of a modifier.
+{{< alert type="info" >}}
+Possessive Nouns can never be the subject of a modifier.
 {{< /alert >}}
 
 ***Possessive Nouns = Adjectives***
@@ -201,7 +201,7 @@ Except for *that*, these words almost always signal noun modifiers.
 - ***Where:*** Noun Place.
 
 {{< alert type="danger" >}}
-🚨 “Where” ≠ metaphorical place:
+“Where” ≠ metaphorical place:
 condition, situation, case, circumstances, or arrangement
 
 Use ***“Which”*** in these situations.
@@ -245,8 +245,8 @@ Exhausted from her job, she bought a lottery ticket with hopes of winning big. (
 These modify anything that isn’t just a plain noun. (Everything ≠ Noun)
 
 
-{{< alert type="warning" >}}
-💡 They answer questions like *how*, *where*, *when*, or *why* an action occurred.
+{{< alert type="info" >}}
+They answer questions like *how*, *where*, *when*, or *why* an action occurred.
 {{< /alert >}}
 
 In general adverbial modifiers can be placed anywhere in the sentence and don’t have the positional bound like noun modifiers.
@@ -277,8 +277,8 @@ It is almost like a complete sentence but has a subordinator (*although*) at the
 | --- | --- | --- | --- | --- | --- |
 | if | yet | after | while | since | when |
 
-{{< alert type="warning" >}}
-💡 The subordinator and the clause-subbordinator relationship should be consistent.
+{{< alert type="info" >}}
+The subordinator and the clause-subbordinator relationship should be consistent.
 
 *Although the economy is strong, the retail industry is doing well.* ❌
 {{< /alert >}}
@@ -321,7 +321,7 @@ WHICH always refers to the closest preceding noun.
 But here it is being used to refer to an entire clause.
 
 {{< alert type="danger" >}}
-🚨 Use WHICH *only* to refer to nouns — never to refer to an entire clause.
+Use WHICH *only* to refer to nouns — never to refer to an entire clause.
 {{< /alert >}}
 ### Corrections
 
@@ -359,8 +359,8 @@ On the tougher questions, ***one modifier can be made part of the sentence***:
 
 ### Countable Vs. Uncountable Things
 
-{{< alert type="warning" >}}
-💡 Try counting on the object to check if it’s Un/countable<br>
+{{< alert type="info" >}}
+Try counting on the object to check if it’s Un/countable<br>
 &emsp;1 Hat, 2 hat, 3 hat ✅<br>&emsp;1 Patience, 2 Patience, 3 Patience ❌
 {{< /alert >}}
 
@@ -409,12 +409,12 @@ On the tougher questions, ***one modifier can be made part of the sentence***:
 {{< /split >}}
 {{< vs 2 >}}
 
-{{< alert type="warning" >}}
-💡 “*MORE”*, “*MOST”, & “ALL“* work for both countable & uncountable.
+{{< alert type="info" >}}
+“*MORE”*, “*MOST”, & “ALL“* work for both countable & uncountable.
 {{< /alert >}}
 
 {{< alert type="danger" >}}
-🚨 *LESS* is being used too frequently for countable things. Instead FEWER must be used.
+*LESS* is being used too frequently for countable things. Instead FEWER must be used.
 
 &emsp;❌ There were <u>less</u> Numidian KINGS than Roman emperors.
 <br>&emsp;✅ There were <u>fewer</u> Numidian KINGS than Roman emperors.
@@ -429,8 +429,8 @@ Dollars and gallons (unit nouns) by nature, are countable. But these nouns repre
 - Comparative form of adjectives/adverbs (better, worse, more, less) for 2 things.
 - Superlative form of adjectives/adverbs (best, worst, most, least) for > 2 things.
 
-{{< alert type="warning" >}}
-💡 2 Things ⇒ BETWEEN | >2 Things ⇒ AMONG
+{{< alert type="info" >}}
+2 Things ⇒ BETWEEN | >2 Things ⇒ AMONG
 
 &emsp;✅ I mediated a dispute BETWEEN Maya and Kalen.
 <br>&emsp;✅ I mediated a dispute AMONG Maya, Logan, and Kalen.
@@ -458,7 +458,7 @@ Watch out for *redundancies* with increase/decrease:
 #### “That” is a modifier
 
 {{< alert type="danger" >}}
-🚨 “***That”***, “***Which”***, “***Who”***, & “***Where”*** modify the immediately preceding noun.
+“***That”***, “***Which”***, “***Who”***, & “***Where”*** modify the immediately preceding noun.
 {{< /alert >}}
 
 #### “That of” is used for comparison

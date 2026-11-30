@@ -19,8 +19,8 @@ Real-life data has fatter tails, that is a very high probability of shorter loss
 
 In EVT, we fit the distribution to only the tail of the data. It’s also called the semi-parametric method. Applicable ***only at the tails*** and for ***random variables >0***
 
-{{< alert type="warning" >}}
-💡 so we multiply the -ve returns with (-1) and fit it.
+{{< alert type="info" >}}
+so we multiply the -ve returns with (-1) and fit it.
 {{< /alert >}}
 
 # Method
@@ -128,6 +128,6 @@ Now:
 - Daily EVT VaR > Daily ND VaR
 - $\xi$ < 0.5
 
-{{< alert type="warning" >}}
-💡 So for values >10, the T-Day VaR is almost the same for EVT & ND.
+{{< alert type="info" >}}
+So for values >10, the T-Day VaR is almost the same for EVT & ND.
 {{< /alert >}}

@@ -9,4 +9,9 @@
   {{ with resources.Get "scripts/golu.js" | minify | fingerprint }}
     <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
   {{ end }}
+{{ else }}
+  {{/* Blog pages: resizable/collapsible sidebar and table of contents. */}}
+  {{ with resources.Get "scripts/panes.js" | minify | fingerprint }}
+    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{ end }}
 {{ end }}

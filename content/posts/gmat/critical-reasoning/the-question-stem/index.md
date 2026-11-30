@@ -215,7 +215,7 @@ These question are specially encountered in the higher-difficulty problems.
 </details> 
    
 {{< alert type="danger" >}}
-🚨 ***QUESTIONX ≠ OPPOSITE QUESTION*** (eg. ***WEAKENX ≠ STRENGTHEN***)
+***QUESTIONX ≠ OPPOSITE QUESTION*** (eg. ***WEAKENX ≠ STRENGTHEN***)
 
 Having an “except” in the Q stem doesn’t mean we have to find the polar opposite. For eg. “Each of the following statements weaken the argument EXCEPT”. 
 
@@ -230,8 +230,8 @@ A “Weaken EXCEPT” question **does not** ask you to find the statement that s
 {{< /alert >}}
 </details> 
 
-{{< alert type="warning" >}}
-💡 For both “*except*” & “*least*”, there will be 4 options that will clearly meet the stated criteria (weaken, strengthen, resolve, etc.) and the 1 correct answer will not.
+{{< alert type="info" >}}
+For both “*except*” & “*least*”, there will be 4 options that will clearly meet the stated criteria (weaken, strengthen, resolve, etc.) and the 1 correct answer will not.
 {{< /alert >}}
 
 ## Practice
@@ -259,7 +259,7 @@ A “Weaken EXCEPT” question **does not** ask you to find the statement that s
 It’s highly effective in quickly finding correct answer choices and avoiding incorrect answer choices. Prephasing also helps you keep alert and in touch with the elements of the problem.
 
 {{< alert type="danger" >}}
-🚨 Always read all the answer choices
+Always read all the answer choices
 {{< /alert >}}
 
 #### Contenders Vs. Losers
@@ -274,7 +274,7 @@ Sort the answer choices into contenders & losers.
 As we encounter a contender, we ***check it’s merit against the previous best contender***. This process may seem tedious, but keeps us on our toes & saves time in the long run.
 
 {{< alert type="danger" >}}
-🚨 **NEVER DWELL ON THE PREVIOUS QUESTION!!!!!**
+**NEVER DWELL ON THE PREVIOUS QUESTION!!!!!**
 {{< /alert >}}
 
 ## Fill In the Blank Questions

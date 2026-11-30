@@ -16,8 +16,8 @@ math: true
 ---
 These questions ask you to identify the answer choice that best supports the argument. The correct answer choice does not necessarily justify the arguments, nor is the correct answer choice necessarily an assumption of the argument.
 
-{{< alert type="warning" >}}
-💡 The correct answer choice simply helps the argument in some way.
+{{< alert type="info" >}}
+The correct answer choice simply helps the argument in some way.
 {{< /alert >}}
 
 ## Rules to Solve (*Same as Weaken*)

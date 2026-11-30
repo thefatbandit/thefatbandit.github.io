@@ -16,8 +16,8 @@ math: true
 ---
 Cause & effect reasoning asserts/denies whether one thing causes another, or, is caused by another. 
 
-{{< alert type="warning" >}}
-💡 Most tested logical concept in GMAT CR stimuli.
+{{< alert type="info" >}}
+Most tested logical concept in GMAT CR stimuli.
 {{< /alert >}}
 
 ## What is Causality?

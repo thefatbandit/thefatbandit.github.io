@@ -26,7 +26,7 @@ Applying the primary objectives, we’ll most likely have selected the conclusio
 
 {{< alert type="danger" >}}
 
-🚨 Many Main Point problems will place the ***conclusion*** either ***at the beginning*** or ***at the end.*** Its not necessary to have them at the end of the stimulus.
+Many Main Point problems will place the ***conclusion*** either ***at the beginning*** or ***at the end.*** Its not necessary to have them at the end of the stimulus.
 {{< /alert >}}
 
 ## Question Stem Format

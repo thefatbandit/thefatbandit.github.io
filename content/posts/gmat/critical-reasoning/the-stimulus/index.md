@@ -77,7 +77,7 @@ To know this we must recognize whether a conclusion exists. For this we must ide
 There are certain indicator words before premises & conclusions that help in differentiating between the 2. 
 
 {{< alert type="danger" >}}
-🚨 **REMEMBER + REVISE THESE INDICATORS**
+**REMEMBER + REVISE THESE INDICATORS**
 {{< /alert >}}
 
 <details><summary><u>Premise Vs. Conclusion Indicators</u></summary>
@@ -150,8 +150,8 @@ There are certain indicator words before premises & conclusions that help in dif
 
 **NOTE:** Premises & Conclusion can be constructed without these indicator words also.
 
-{{< alert type="warning" >}}
-💡 **A Confusing Form (conclusion/premise)**
+{{< alert type="info" >}}
+**A Confusing Form (conclusion/premise)**
 In this, the conclusion & the premise indicators are placed back-to-back
 **E.g. 
 1.** "Therefore, since..."
@@ -177,14 +177,14 @@ Here **PREMISE** is present after this clause. Following this a ***2nd comma*** 
 {{< /alert >}}
 </details>
 
-{{< alert type="warning" >}}
-💡 A ***call for action*** ("we should...", "they must...", etc.) is also a conclusion statement
+{{< alert type="info" >}}
+A ***call for action*** ("we should...", "they must...", etc.) is also a conclusion statement
 {{< /alert >}}
 
 In matters where you are stuck, use the *"why test"* to the argument to identify the conclusion. 
 
 {{< alert type="danger" >}}
-🚨 **The** ***"Why Test"*** **(RAM BAAN ILAAJ)
+**The** ***"Why Test"*** **(RAM BAAN ILAAJ)
 *USE IT ON A REQUIRED BASIS ONLY***
 
 Ask "*why*" for statements in the argument. The statement that is answered by the argument for the "*why*" is the conclusion.
@@ -314,8 +314,8 @@ Features the counter-premise indicator “however” and the premise indicator �
 </details>
 
 {{< vs 1 >}}
-{{< alert type="warning" >}}
-💡 **Recognizing Conclusions Without Indicators**
+{{< alert type="info" >}}
+**Recognizing Conclusions Without Indicators**
 Force the parts of the argument to be the premise & conclusion using indicator words & see if it's making logical sense. If not, reverse the premise-conclusion & check again
 
 {{< /alert >}}

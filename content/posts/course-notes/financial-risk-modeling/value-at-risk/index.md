@@ -67,7 +67,7 @@ Here for ***99% VaR***:
 
 {{< img src="images/cont.jpg" height="400" width="600" align="center">}}
     
-{{< alert type="warning" >}} 💡 $z=\frac{x-\mu}{\sigma}$ {{< /alert >}}
+{{< alert type="info" >}} $z=\frac{x-\mu}{\sigma}$ {{< /alert >}}
 
 
 2. Normal Distribution X~[25,100], 99.9 VaR
@@ -99,8 +99,8 @@ Process:
 - Set the time horizon $[1\ day]$
 - Get $\sigma$ of the underlying risk factor $[Returns]$
     
-{{< alert type="warning" >}}
-💡 **Jarque-Bera Test of Normality**
+{{< alert type="info" >}}
+**Jarque-Bera Test of Normality**
 
 $JB=[\frac{Skew^2}{6}+\frac{(kurt-3)^2}{24}]=\chi^2_{2DoF}$
    
@@ -141,8 +141,8 @@ Therefore $E(R_{annual})=\sum E(R_i)$
 
 Now $Var(R_{annual})=Var(\sum R_i)$ 
 
-{{< alert type="warning" >}}
-💡 $Var(X_1+X_2)= Var(X_1) + Var(X_2) + CoVar(X_1,X_2)$
+{{< alert type="info" >}}
+$Var(X_1+X_2)= Var(X_1) + Var(X_2) + CoVar(X_1,X_2)$
 {{< /alert >}}
 
 2. Assuming the Daily Returns to be Identically Distributed, 
@@ -161,8 +161,8 @@ $$
 - Take the gain/returns that have 5% of data above them.
 - This value is your sort of like your ***5% median*** types & is your ***95% VaR***
 
-{{< alert type="warning" >}}
-💡 Non-Parametric VaR doesn’t assume any distribution for your data.
+{{< alert type="info" >}}
+Non-Parametric VaR doesn’t assume any distribution for your data.
 {{< /alert >}}
 
 ## Correlated Returns Over Time
@@ -275,8 +275,8 @@ $$CZ = \frac{-\frac{1}{\sqrt{2\pi}}e^{-\frac{z^2}{2}}|_{-\infty}^{Z^\ast}}{1-CL}
 
 {{< /split >}}
 
-{{< alert type="warning" >}}
-💡 CVaR always follows the sub-additivity property.
+{{< alert type="info" >}}
+CVaR always follows the sub-additivity property.
 But if the $R\sim N$, then all $\sigma$, $VaR$, $CVaR$ hold true
 {{< /alert >}}
 

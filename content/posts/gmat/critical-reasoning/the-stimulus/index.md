@@ -414,8 +414,8 @@ Refer back/forward to ideas in the stimulus without explicitly naming the idea. 
 
 **Truthfulness:** Absolute truth about whether the stuff happens in the real world.
 
-{{< alert type="danger">}}
-🚨 Just focus on whether the conclusion is true **RELATIVE** to the premises.
+{{< alert type="danger" >}}
+Just focus on whether the conclusion is true **RELATIVE** to the premises.
 {{< /alert >}}
 
 ## Argument Analysis
@@ -434,8 +434,8 @@ An item that ***must be true*** based on the information in the argument.
 
 A premise that must be true in order for the argument to be true.
 
-{{< alert type="danger">}}
-🚨 Know precisely what the author said. **DON'T GENERALIZE!**
+{{< alert type="danger" >}}
+Know precisely what the author said. **DON'T GENERALIZE!**
 {{< /alert >}}
 
 <details><summary><b><u>Quantity Vs. Probability Indicators</u></b></summary>

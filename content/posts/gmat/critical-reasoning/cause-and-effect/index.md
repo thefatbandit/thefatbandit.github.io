@@ -64,8 +64,8 @@ So it’s important to determine where in the argument the causal assertion is m
 2. **<u>≥Two events occurring at the same time:</u>** The two events could be the result of a third event. Or they could be simply correlated without one causing the other
     - The consumption of ice cream has been found to correlate with the murder rate. Therefore, consuming ice cream must cause one to be more likely to commit murder.
     
-{{< alert type="warning">}}
-💡 These events might be explained as effects of a single cause, hot weather.
+{{< alert type="info" >}}
+These events might be explained as effects of a single cause, hot weather.
 When the weather is warmer, ice cream consumption & the murder rate tend to rise.
 
 🙂This is actually true for larger cities🙂
@@ -78,8 +78,8 @@ Unlike real life scenarios, a GMAT speaker concludes that the stated cause is th
 
 This is because, he or she must have weighed and considered every possible alternative and then rejected each one.
 
-{{< alert type="warning">}}
-💡 Thus, in every argument with a causal conclusion that appears on the GMAT, ***the speaker believes that the stated cause is in fact the only cause*** and ***all other theoretically possible causes are not actual causes.***
+{{< alert type="info" >}}
+Thus, in every argument with a causal conclusion that appears on the GMAT, ***the speaker believes that the stated cause is in fact the only cause*** and ***all other theoretically possible causes are not actual causes.***
 {{< /alert >}}
 
 ## Examples

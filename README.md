@@ -1,6 +1,6 @@
-# thefatbandit.github.io
+# arneshissar.com
 
-Source for my personal site, built with [Hugo](https://gohugo.io) and the
+Source for my personal site, [arneshissar.com](https://arneshissar.com), built with [Hugo](https://gohugo.io) and the
 [Toha](https://github.com/hugo-toha/toha) theme (pulled in as a Hugo module).
 
 ## Run it locally
